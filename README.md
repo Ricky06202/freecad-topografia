@@ -1,5 +1,7 @@
 # Topografía para FreeCAD
 
+[English](README.en.md)
+
 Banco de trabajo (Workbench) para dibujar líneas abiertas (calles, caminos y ejes), parcelas cerradas y consultar longitudes, área y perímetro. Interfaz en español; proyecto piloto para uso personal.
 
 > Estado: versión 1.0.0. El usuario confirmó que una versión anterior arrancó y funcionó en FreeCAD. **La selección rectangular, el tamaño de punto y el diálogo de orden 0.7 siguen pendientes de prueba manual en FreeCAD**, en especial clics en el visor, curvas, subdivisiones y escala al imprimir. No sustituye levantamientos, comprobaciones ni planos firmados por profesionales. El trabajo con coordenadas geográficas (latitud/longitud), sistemas de referencia, linderos oficiales y georreferenciación vendrá después.
@@ -135,7 +137,7 @@ El banco de trabajo ahora permite **trazados abiertos**. No hace falta cerrar la
 1. Instala FreeCAD 1.0 o posterior. El usuario confirmó funcionamiento de una versión anterior; **la selección visual y los tramos de 0.6 todavía no se han probado en FreeCAD**.
 2. Abre FreeCAD. Activa **Ver → Paneles → Consola de Python** (View → Panels → Python console).
 3. Escribe en esa consola: `import os; print(os.path.join(App.getUserAppDataDir(), 'Mod'))` y pulsa Enter. Esa es la carpeta de complementos **de tu instalación**. Créala si aún no existe. La ubicación puede variar según FreeCAD, Flatpak, Snap o versión.
-4. Abre el repositorio privado en GitHub: https://github.com/Ricky06202/freecad-topografia. Pulsa **Code → Download ZIP** (inicia sesión con permisos). Descomprime el ZIP.
+4. Abre el repositorio en GitHub: https://github.com/Ricky06202/freecad-topografia. Pulsa **Code → Download ZIP**. Descomprime el ZIP.
 5. Copia la carpeta descomprimida completa a `Mod/` y cámbiale el nombre a `freecad-topografia` si hace falta. Verifica que exista **`Mod/freecad-topografia/package.xml`** y dentro **`Mod/freecad-topografia/freecad/Topografia/init_gui.py`**. Evita una carpeta duplicada `freecad-topografia/freecad-topografia/`.
 6. Cierra **completamente** FreeCAD, vuelve a abrirlo y selecciona **Topografía** en el selector de bancos de trabajo, junto a Part y Part Design.
 7. Pulsa **Crear parcela**, pega los cuatro puntos de ejemplo (abajo), acepta y comprueba **Área = 50 m²** y **Perímetro = 30 m** con **Medir parcela**.
@@ -144,7 +146,7 @@ La versión 0.9.6 incorpora la lectura ASC con descripción final, etiquetas de 
 
 ### Alternativa: instalar con Git
 
-Abre una terminal dentro del `Mod/` obtenido arriba y ejecuta: `git clone https://github.com/Ricky06202/freecad-topografia.git`. Si el repositorio es privado, GitHub solicitará autenticación. Para actualizar, ejecuta `git pull` dentro de `freecad-topografia` con FreeCAD cerrado; luego reinícialo.
+Abre una terminal dentro del `Mod/` obtenido arriba y ejecuta: `git clone https://github.com/Ricky06202/freecad-topografia.git`. Para actualizar, ejecuta `git pull` dentro de `freecad-topografia` con FreeCAD cerrado; luego reinícialo.
 
 ### Ejemplo de puntos
 
@@ -243,7 +245,7 @@ Las distancias de tramos son **horizontales**; una distancia inclinada necesita 
 
 - **No aparece Topografía:** comprueba la ubicación de la carpeta, que `package.xml` esté directamente dentro de `freecad-topografia` y reinicia FreeCAD. Activa **Ver → Paneles → Vista de informes** para revisar errores.
 - **Error de coordenadas:** utiliza Este/Norte en metros, un punto decimal y vértices ordenados sin autointersecciones. No ingreses latitud/longitud directamente.
-- **GitHub no deja descargar:** el repositorio es privado y requiere que tu cuenta tenga acceso.
+- **GitHub no deja descargar:** comprueba tu conexión; el repositorio es público y no requiere cuenta.
 - **No aparece en el Addon Manager:** todavía no se ha registrado en el catálogo oficial; esta instalación es **manual**.
 
 ## Estructura
