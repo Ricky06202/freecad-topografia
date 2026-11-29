@@ -278,4 +278,4 @@ El alcance, dependencias y pruebas de aceptación están en [docs/ROADMAP.md](do
 - [Road Workbench](https://github.com/HakanSeven12/Road) — funcionalidades topográficas más avanzadas (LGPL-2.1-or-later).
 - [Geomatics Workbench](https://github.com/GitHub-XK/FreeCAD-Geomatics-Workbench) — ideas de importación y tratamiento de puntos (LGPL).
 
-**Licencia:** pendiente de decisión antes de distribuirlo públicamente. Este código inicial es original y no copia código de Road o Geomatics.
+**Licencia:** [LGPL-2.1-or-later](LICENSE). Copyright © 2026 Ricardo Sanjur. Este programa es software libre: puedes redistribuirlo o modificarlo según la GNU Lesser General Public License, versión 2.1 o, a tu elección, cualquier versión posterior. Se distribuye SIN NINGUNA GARANTÍA. Este código inicial es original y no copia código de Road o Geomatics.

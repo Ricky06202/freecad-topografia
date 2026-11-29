@@ -5,6 +5,7 @@
   <version>1.0.0</version>
   <date>2026-11-16</date>
   <maintainer>RSanjur</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
   <url type="repository" branch="main">https://github.com/Ricky06202/freecad-topografia</url>
   <url type="bugtracker">https://github.com/Ricky06202/freecad-topografia/issues</url>
   <icon>freecad/Topografia/resources/topografia.svg</icon>
