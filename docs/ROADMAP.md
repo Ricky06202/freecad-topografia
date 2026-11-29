@@ -2,7 +2,7 @@
 
 **Estado:** aprobado para ejecución incremental, 10 de noviembre de 2026.  
 **Producto:** Workbench de FreeCAD en español; no aplicación independiente, no servidor, no colección de macros.  
-**Repositorio:** privado; la documentación pública, licencia y publicación en el catálogo oficial quedan por decidir.
+**Repositorio:** público, con licencia LGPL-2.1-or-later; la publicación en el catálogo oficial queda pendiente de la prueba manual.
 
 ## Meta y usuarios
 
@@ -27,7 +27,7 @@ Una persona que trabaja con topografía debe poder iniciar un proyecto, importar
 - Vista previa con orden explícito de coordenadas **Norte/Este (Sight)** frente a **Este/Norte (FreeCAD)**.
 - Conservar cada aparición de los puntos y advertir nombres reutilizados o coordenadas incompatibles.
 - Rechazar binarios `.XYZ.txt` / `.ZAK.TXT` sin formato documentado; no fingir que son archivos de texto.
-- **Salida:** reproducir las áreas mostradas por `2023X21.TXT` (1298.19 m² y 11845.2634 m²), `201852.TXT` (959.5383 m²), y detectar el arco en `CADSPLIT.TXT`. No publicar datos originales sin permiso.
+- **Salida:** reproducir las áreas declaradas por los reportes Sight de muestra y detectar arcos en ellos. No publicar datos originales sin permiso.
 
 ### Fase 2 — Modelo de proyecto y editor de puntos
 
@@ -51,7 +51,7 @@ Una persona que trabaja con topografía debe poder iniciar un proyecto, importar
 - Dividir una parcela por línea, distancia, porcentaje o área objetivo (cuando el caso geométrico lo permita).
 - Offset, conexiones entre puntos, coincidencia de colindancias y resumen de lotes; detectar superposiciones y huecos.
 - Validación de superficie: suma de las áreas resultantes vs. superficie de origen con tolerancia declarada.
-- **Salida:** reproducir un ejemplo de subdivisión con rotonda/arcos basado en geometría sintética equivalente a `CADSPLIT.TXT`.
+- **Salida:** reproducir un ejemplo de subdivisión con rotonda/arcos basado en geometría sintética.
 
 ### Fase 5 — Terreno y altimetría
 
@@ -81,7 +81,7 @@ Una persona que trabaja con topografía debe poder iniciar un proyecto, importar
 
 - Conjunto de pruebas con datos ficticios/licenciados y casos de referencia verificables; sin subir archivos personales ni de clientes.
 - Etiquetar versión estable, generar notas de publicación y comprobar instalación limpia.
-- Decidir licencia, distribución y registro en Addon Manager oficial **solo después** de validar el prototipo.
+- Licencia decidida: LGPL-2.1-or-later. Registrar en el Addon Manager oficial **solo después** de validar el prototipo.
 - Mantener correcciones y compatibilidad con futuras versiones de FreeCAD.
 
 ## Priorización de uso
@@ -119,8 +119,8 @@ Reglas: el núcleo geométrico no debe importar FreeCAD; las operaciones de inte
 
 - El sistema de coordenadas, las unidades del levantamiento y el tipo de plano de entrega no se identifican en todos los archivos suministrados; pedir confirmación cuando esa decisión impacte las mediciones o exportaciones.
 - Los archivos Sight contienen operaciones históricas y estaciones redefinidas. No combinarlas ni sobrescribirlas automáticamente.
-- Los arcos en `CADSPLIT.TXT` requieren geometría circular; los binarios `XYZ/ZAK` quedan fuera hasta obtener su especificación.
-- Definir licencia antes de redistribución; de momento solo ideas tomadas de FreeCAD y otros workbenches, sin copiar código con licencia incompatible.
+- Los arcos en reportes Sight requieren geometría circular; los binarios `XYZ/ZAK` quedan fuera hasta obtener su especificación.
+- Licencia LGPL-2.1-or-later; solo ideas tomadas de FreeCAD y otros workbenches, sin copiar código con licencia incompatible.
 - Los reportes de cálculos no equivalen a validación catastral/legal; para planos oficiales sigue siendo necesaria revisión por profesional competente.
 
 ## Fuentes de diseño
